@@ -1,0 +1,55 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Header Container ===== */
+.header {
+  background-color: #222;
+  /* Dark background */
+  color: white;
+  /* White text */
+  display: flex;
+  /* Flexbox for horizontal layout */
+  justify-content: space-between;
+  /* Space between title and nav */
+  align-items: center;
+  /* Vertically center items */
+  padding: 15px 40px;
+  /* Spacing around header */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  /* Soft shadow */
+}
+
+/* ===== Brand Title ===== */
+.header h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* ===== Navigation Menu ===== */
+.header ul {
+  list-style: none;
+  /* Remove bullets */
+  display: flex;
+  /* Horizontal layout */
+  gap: 25px;
+  /* Space between items */
+}
+
+/* ===== Each Menu Item ===== */
+.header li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* ===== Hover Effect ===== */
+.header li:hover {
+  color: #00bcd4;
+  /* Light blue hover */
+}
+

@@ -1,0 +1,31 @@
+footer,
+.footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Link styling inside footer */
+.footer a {
+    color: #00bcd4;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 4px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.footer a:hover {
+    color: #ff4081;
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+    .footer {
+        font-size: 0.9rem;
+        padding: 0.8rem 0;
+    }
+}
